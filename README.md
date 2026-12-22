@@ -1,3 +1,3 @@
-# NatureOn Açaí
+# Nativa Açaí
 
-Site NatureOn Açaí — hero slider de sabores + seções institucionais. Peça de portfólio.
+Site Nativa Açaí — hero slider de sabores + seções institucionais. Marca fictícia criada como peça de portfólio.
